@@ -18,35 +18,7 @@ CAD Model Google Drive Folder
 * [[https://www.digikey.com/|Digikey]]
 * [[https://www.sparkfun.com/wish_lists/140956|Sparkfun]]
 
-## Sub-Assemblies ##
-
-* Frame
-* Air Circulation 
 * (3) 8-32 x 1.75 button head partially threaded
-(2) 1/2" NPT PVC pipe adapter
-(2) PVC pipe bushing 3/4" male to 1/2" female
 
-Temperature Control
-
-Water Manifold
-
-Peristaltic Pump
-
-Power Module
-
-Brain Module
-
-Tools needed to make from scratch
-  * Crimper
-  * Wire Cutter
-
-Supplies needed
-  * 16 AWG Wire, Red
-
-Light Panel
-
-Electronics Panel
-
-Chiller
 
 [PFC v2.0 Build Video Minute Markers](https://www.youtube.com/watch?v=Uf1FqjcPWsI&t=1799s)
