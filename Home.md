@@ -1,5 +1,7 @@
 # PFC v2.0 Digital Farm Lab Build Notes #
 
+Autodesk Fusion 360 Model: https://a360.co/2PHdx2d
+
 Bill of Materials
 
 CAD Model Google Drive Folder
