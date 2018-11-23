@@ -1,5 +1,7 @@
 # PFC v2.0 Digital Farm Lab Build Notes #
 
+How this wiki is organized:
+
 What's in the repository:
 1. Folder 1
 2. Folder 2
