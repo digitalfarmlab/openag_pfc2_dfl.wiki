@@ -2,10 +2,6 @@
 
 Autodesk Fusion 360 Model: https://a360.co/2PHdx2d
 
-Bill of Materials
-
-CAD Model Google Drive Folder
-
 ## Suppliers List ##
 * [[http://a.co/eee9UyS|Amazon]] Note: quantities are for 2 FCs
 * [[https://www.trcelectronics.com/ecomm/LoginForm.aspx|TRC Electronics]]
