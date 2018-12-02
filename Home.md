@@ -1,10 +1,12 @@
-# PFC v2.0 Digital Farm Lab Build Notes #
+# PFC v2.0 Digital Farm Lab Engineering Documentation #
 
-How this wiki is organized:
+Welcome! This wiki details the design and engineering of the Digital Farm Lab's version of the Open Agriculture Initiative's Personal Food Computer v2.
+
+We have changed the organization of the repository as follows:
 
 What's in the repository:
-1. Folder 1
-2. Folder 2
+1. CAD - 
+2. CAM - 
 3. Folder 3
 
 [Autodesk Fusion 360 Model](https://a360.co/2PHdx2d)
