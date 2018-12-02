@@ -1,6 +1,6 @@
 # PFC v2.0 Digital Farm Lab Engineering Documentation #
 
-Welcome! This wiki details the design and engineering of the Digital Farm Lab's version of the Open Agriculture Initiative's Personal Food Computer v2.
+Welcome! This wiki contains information on the design and engineering of the Digital Farm Lab's version of the Open Agriculture Initiative's Personal Food Computer v2.
 
 We have changed the organization of the repository as follows:
 
