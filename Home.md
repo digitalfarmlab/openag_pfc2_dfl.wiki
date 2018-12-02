@@ -14,18 +14,18 @@ What's in the repository:
 
 [Open Agriculture Initiative PFC v2.0 Build Video](https://www.youtube.com/watch?v=Uf1FqjcPWsI&t=1799s)
 
-### Licenses ###
-
-### Attribution ###
-
-### Expected build time ###
-
-### Cost ###
-
-### Expertise Level ###
+* Licenses
+* Attribution
+* Expected build time
+* Cost
+* Expertise Level
 
 ## Design Files ##
 
 ### CAD, CAM ###
 
 ### BOM ###
+
+## Build Tutorial ##
+
+Follow the sidebar on the right to build tutorials for each system!
